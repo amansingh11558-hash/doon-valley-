@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Doon Valley Inventory Pro",
+  "description": "Professional-grade inventory and billing management system with vendor tracking, automated invoice generation, and audit-safe logs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
